@@ -1,0 +1,54 @@
+# Redraws the profile cards with fresh GitHub and social numbers: every 4 hours, when profile/ changes on main,
+# and by hand from the Actions tab (Run workflow).
+# Optional: add a repository secret PROFILE_TOKEN (a personal access token, read-only) to count private contributions too;
+# without it the built-in GITHUB_TOKEN is used, which sees public activity only.
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '17 */4 * * *' # every 4 hours, at 17 past
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - '!profile/data/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: profile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+      - run: npm ci
+      - name: Fetch numbers
+        run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - run: npm run check
+      - name: Commit if anything changed
+        run: |
+          cd ..
+          git add README.md profile/cards profile/data/social.json profile/assets/artists
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile cards'
+          git push
