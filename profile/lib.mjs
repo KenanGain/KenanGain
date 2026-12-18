@@ -74,6 +74,9 @@ Object.assign(PALETTES, {
     dark: { bg: '#0E0B16', border: '#2A2340', text: '#F1EEF9', sub: '#9C94B4', lv: ['#18132A', '#3B2470', '#5B36B0', '#8B5CF6', '#C4B5FD'], ink: '#A78BFA' },
     light: { bg: '#FFFFFF', border: '#E4DEF3', text: '#1A1530', sub: '#6B6385', lv: ['#F1EDFB', '#D4C6FB', '#A98BF7', '#7C3AED', '#4C1D95'], ink: '#6D28D9', eye: '#4C1D95' } }),
 });
+// Card style switches. border: the thin outline around every card (config.border, or --no-border to try without).
+export const STYLE = { border: true };
+
 export const THEMES = { light: {}, dark: {} };
 export function usePalette(name) {
   if (!PALETTES[name]) throw new Error(`Unknown palette "${name}". Use one of: ${Object.keys(PALETTES).join(', ')}`);
@@ -206,7 +209,7 @@ export class Card {
       ...this.extraCss,
       `@media (prefers-reduced-motion:reduce){*{animation:none!important}}`,
     ].join('');
-    const frame = this.frame ? `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="16" fill="${T.bg}" stroke="${T.border}" stroke-width="2"/>` : '';
+    const frame = this.frame ? `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="16" fill="${T.bg}"${STYLE.border ? ` stroke="${T.border}" stroke-width="2"` : ''}/>` : '';
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="t">` +
       `<title id="t">${esc(this.title)}</title>${this.desc ? `<desc>${esc(this.desc)}</desc>` : ''}` +
       `<style>${css}</style>${this.defs.length ? `<defs>${this.defs.join('')}</defs>` : ''}${frame}${this.parts.join('')}${this.sampleLabel()}</svg>`;

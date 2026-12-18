@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { DISPLAY, rng, esc, longest, usePalette, THEMES } from './lib.mjs';
+import { DISPLAY, rng, esc, longest, usePalette, THEMES, STYLE } from './lib.mjs';
 import * as intro from './cards-intro.mjs';
 import * as st from './cards-stats.mjs';
 import * as more from './cards-more.mjs';
@@ -24,6 +24,7 @@ const hasGithub = fs.existsSync(path.join(HERE, 'data/github.json'));
 const gh = hasGithub ? read('data/github.json') : sampleGithub();
 const sample = !hasGithub;
 // Colour scheme: config.palette, or `node render.mjs --palette red` to try another one.
+STYLE.border = !process.argv.includes('--no-border') && config.border !== false;
 const argPalette = process.argv.includes('--palette') ? process.argv[process.argv.indexOf('--palette') + 1] : null;
 usePalette(argPalette ?? config.palette ?? 'mono');
 const resolveUrl = u => u?.startsWith('contact:') ? contact.find(c => c.id === u.slice(8))?.url : u;

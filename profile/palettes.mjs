@@ -8,3 +8,6 @@ fs.rmSync(new URL('preview-cards', import.meta.url), { recursive: true, force: t
 for (const name of Object.keys(PALETTES)) {
   execFileSync(process.execPath, ['render.mjs', '--palette', name, '--out', `preview-cards/${name}`], { cwd: new URL('.', import.meta.url), stdio: 'inherit' });
 }
+// The README's own scheme without the card outlines, to compare.
+const own = JSON.parse(fs.readFileSync(new URL('config.json', import.meta.url), 'utf8')).palette;
+execFileSync(process.execPath, ['render.mjs', '--palette', own, '--no-border', '--out', `preview-cards/${own}-no-border`], { cwd: new URL('.', import.meta.url), stdio: 'inherit' });
