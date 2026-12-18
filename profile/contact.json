@@ -1,0 +1,5 @@
+[
+  { "id": "email", "name": "Email", "icon": "gmail", "label": "kenangain2910@gmail.com", "url": "mailto:kenangain2910@gmail.com" },
+  { "id": "wa-ca", "name": "WhatsApp Canada", "icon": "whatsapp", "label": "+1 437 436 4786", "url": "https://wa.me/14374364786" },
+  { "id": "wa-in", "name": "WhatsApp India", "icon": "whatsapp", "label": "+91 820 028 0008", "url": "https://wa.me/918200280008" }
+]

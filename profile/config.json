@@ -1,0 +1,1321 @@
+{
+  "username": "KenanGain",
+  "repo": "KenanGain/KenanGain",
+  "palette": "graphite",
+  "header": {
+    "lines": [
+      "KENAN",
+      "GAIN"
+    ],
+    "role": "Computer engineer and full-stack developer",
+    "detail": "Cloud, AI and machine learning, streaming",
+    "photo": "assets/avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 864
+    },
+    "grid": 48,
+    "removeBackground": false
+  },
+  "about": {
+    "intro": [
+      "I'm a computer engineer and full-stack developer working across cloud, AI",
+      "and machine learning. I build AI products, and I stream and edit video."
+    ],
+    "commits": [
+      {
+        "message": "Pass NVIDIA AI Infrastructure and Operations exam",
+        "date": "Sep 2026"
+      },
+      {
+        "message": "Build EdgeSurf, a private search engine over 21+ engines",
+        "date": "Feb 2026"
+      },
+      {
+        "message": "Earn 16 cloud and AI certifications",
+        "date": "Jul-Sep 2025"
+      },
+      {
+        "message": "Run SmolLM and Llama 3.2 locally with Ollama",
+        "date": "Sep 2024"
+      },
+      {
+        "message": "Ship a 3D weather app with AI",
+        "date": "Aug 2024"
+      },
+      {
+        "message": "Join GitHub",
+        "date": "Jan 2023"
+      }
+    ]
+  },
+  "connect": [
+    {
+      "name": "Website",
+      "handle": "kenangain.com",
+      "icon": "globe",
+      "url": "https://www.kenangain.com/"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Kenan Gain",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/kenan-gain-33048518a/"
+    },
+    {
+      "name": "YouTube",
+      "handle": "@KnightGamer87",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@KnightGamer87"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@knightgamer87",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/knightgamer87/"
+    },
+    {
+      "name": "GitHub",
+      "handle": "KenanGain",
+      "icon": "github",
+      "url": "https://github.com/KenanGain"
+    },
+    {
+      "name": "Twitch",
+      "handle": "knightgamer2910",
+      "icon": "twitch",
+      "url": "https://twitch.tv/knightgamer2910"
+    },
+    {
+      "name": "X",
+      "handle": "@gain_kenan",
+      "icon": "x",
+      "url": "https://x.com/gain_kenan"
+    },
+    {
+      "name": "Reddit",
+      "handle": "Automated_Artistry",
+      "icon": "reddit",
+      "url": "https://www.reddit.com/user/Automated_Artistry"
+    },
+    {
+      "name": "Discord",
+      "handle": "Knight Gamer",
+      "icon": "discord",
+      "url": "https://discord.gg/YdDyV6QqEN"
+    },
+    {
+      "name": "Facebook",
+      "handle": "kenan.gain",
+      "icon": "facebook",
+      "url": "https://facebook.com/kenan.gain"
+    }
+  ],
+  "certs": {
+    "cloud": [
+      {
+        "id": "aws-cp",
+        "name": "AWS Cloud Practitioner",
+        "issuer": "AWS",
+        "date": "Jul 2025",
+        "badge": "aws-cloud-practitioner.png",
+        "url": "https://www.credly.com/badges/39dc7ebd-4c71-4b7b-87a2-d2522dbd24fd/public_url"
+      },
+      {
+        "id": "az-900",
+        "name": "Azure Fundamentals AZ-900",
+        "issuer": "Microsoft",
+        "date": "Jul 2025",
+        "badge": "azure-az900.png",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification"
+      },
+      {
+        "id": "gcp-cdl",
+        "name": "Cloud Digital Leader",
+        "issuer": "Google Cloud",
+        "date": "Jul 2025",
+        "badge": "cloud-digital-leader.png",
+        "url": "https://www.credly.com/badges/47d30a2e-4695-4a34-ae8e-46739c3bcd27/public_url"
+      },
+      {
+        "id": "comptia",
+        "name": "Cloud Essentials+",
+        "issuer": "CompTIA",
+        "date": "Jul 2025",
+        "badge": "comptia-cloud-essentials.png",
+        "url": "https://www.credly.com/badges/9bf9fc83-69c6-4d69-8230-49b0cf51a22b/public_url"
+      },
+      {
+        "id": "oci-found",
+        "name": "OCI 2025 Foundations Associate",
+        "issuer": "Oracle",
+        "date": "Aug 2025",
+        "badge": "Oracle Cloud Infrastructure 2025 Certified Foundations Associate.png",
+        "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=9F23EA9CDABD0403F2F461CCAE25400C9A6CA4C8B5529CF1E5AB80E75BB3C0FC"
+      },
+      {
+        "id": "ibm-cloud",
+        "name": "Cloud Computing Fundamentals",
+        "issuer": "IBM",
+        "date": "Sep 2025",
+        "badge": "cloud-computing-fundamentals.png",
+        "url": "https://www.credly.com/badges/1026c5d5-31f6-4588-aac8-8f3f851263cd/public_url"
+      }
+    ],
+    "ai": [
+      {
+        "id": "nvidia",
+        "name": "AI Infrastructure and Operations",
+        "issuer": "NVIDIA",
+        "date": "Sep 2026",
+        "badge": "nvidia-certified-associate-ai-infrastructure-and-op.1.png",
+        "url": "https://www.credly.com/earner/earned/share/922daa93-b1ee-4951-abb5-f5570276dd82"
+      },
+      {
+        "id": "aws-ai",
+        "name": "AWS Certified AI Practitioner",
+        "issuer": "AWS",
+        "date": "Jul 2025",
+        "badge": "aws-certified-ai-practitioner.png",
+        "url": "https://www.credly.com/badges/9ed2757a-38a7-44b5-b274-84d2e0343896/public_url"
+      },
+      {
+        "id": "ai-900",
+        "name": "Azure AI Fundamentals AI-900",
+        "issuer": "Microsoft",
+        "date": "Jul 2025",
+        "badge": "azure-ai-fundamentals.png",
+        "url": "https://learn.microsoft.com/en-us/users/kenangain/credentials/cda377724f75b0db"
+      },
+      {
+        "id": "gcp-genai",
+        "name": "Generative AI Leader",
+        "issuer": "Google Cloud",
+        "date": "Jul 2025",
+        "badge": "generative-ai-leader-certification (1).png",
+        "url": "https://www.credly.com/badges/9a6ef02b-e4b6-4889-ad3e-499223bae832/public_url"
+      },
+      {
+        "id": "oci-ai",
+        "name": "OCI 2025 AI Foundations Associate",
+        "issuer": "Oracle",
+        "date": "Aug 2025",
+        "badge": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate.png",
+        "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=8ECBEDDBF41A432652D2FE730242B5D2A27689B00914167AD35C9A59EB45AA2F"
+      },
+      {
+        "id": "ibm-ai",
+        "name": "Artificial Intelligence Fundamentals",
+        "issuer": "IBM",
+        "date": "Sep 2025",
+        "badge": "ibm-artificial-intelligence-fundamentals.png",
+        "url": "https://www.credly.com/badges/dd9fd013-1052-4364-bf4a-7f237cafb035/public_url"
+      },
+      {
+        "id": "cisco-ibm",
+        "name": "AI Fundamentals with IBM SkillsBuild",
+        "issuer": "Cisco",
+        "date": "Sep 2025",
+        "badge": "ai-fundamentals-with-ibm-skillsbuild.png",
+        "url": "https://www.credly.com/badges/bf03923b-1515-4e16-8fe6-be3c88996c5b/public_url"
+      },
+      {
+        "id": "cisco-modern",
+        "name": "Introduction to Modern AI",
+        "issuer": "Cisco",
+        "date": "Sep 2025",
+        "badge": "cisco-introduction-to-modern-ai.png",
+        "url": "https://www.credly.com/badges/0259a81d-5ffc-41ec-ab25-c7ec34a0b4df/public_url"
+      },
+      {
+        "id": "cisco-reviews",
+        "name": "AI at Work: Analyze Customer Reviews",
+        "issuer": "Cisco",
+        "date": "Sep 2025",
+        "badge": "cisco-ai-at-work-analyze-customer-reviews.png",
+        "url": "https://www.credly.com/badges/ccc9ab9c-cae1-4e1f-9cc5-29cb8b08cd94/public_url"
+      },
+      {
+        "id": "ibm-start",
+        "name": "Getting Started with AI",
+        "issuer": "IBM",
+        "date": "Sep 2025",
+        "badge": "ibm-getting-started-with-artificial-intelligence.png",
+        "url": "https://www.credly.com/badges/37724616-5ec7-4550-b3b4-77765d1e138a/public_url"
+      },
+      {
+        "id": "ibm-literacy",
+        "name": "AI Literacy",
+        "issuer": "IBM",
+        "date": "Sep 2025",
+        "badge": "ibm-ai-literacy.png",
+        "url": "https://www.credly.com/badges/7d1fd871-aaa8-42a5-93da-276c6f1017fc/public_url"
+      }
+    ]
+  },
+  "why": [
+    {
+      "title": "Vendor-agnostic",
+      "text": "Less lock-in, and room to change course."
+    },
+    {
+      "title": "Performance",
+      "text": "The best service from AWS, Azure or GCP."
+    },
+    {
+      "title": "Resilience",
+      "text": "Stronger continuity and disaster recovery."
+    },
+    {
+      "title": "AI, ML and data",
+      "text": "Deploy, manage and scale AI workloads."
+    },
+    {
+      "title": "Governance",
+      "text": "Security and compliance on every cloud."
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "AWS Solutions Architect Associate",
+      "text": "Architecture, deployment, fault tolerance"
+    },
+    {
+      "title": "Azure Administrator Associate",
+      "text": "Resources, security, networking, identity"
+    },
+    {
+      "title": "Google Associate Cloud Engineer",
+      "text": "GCP deployment, monitoring, management"
+    },
+    {
+      "title": "Terraform Associate / KCNA",
+      "text": "Infrastructure as code and Kubernetes"
+    },
+    {
+      "title": "Cloud security and DevOps",
+      "text": "CI/CD, containers, security governance"
+    }
+  ],
+  "repos": [
+    {
+      "name": "SmolLM",
+      "text": "Runs the SmolLM 135M, 360M and 1.7B models locally with Ollama."
+    },
+    {
+      "name": "fast-gemini-nano",
+      "text": "Chat with Gemini Nano, the model built into Chrome."
+    },
+    {
+      "name": "Llama-3.2_running_locally",
+      "text": "Runs Llama 3.2 on your own machine, with a streaming API."
+    },
+    {
+      "name": "Weather-3d-ai-app",
+      "text": "3D weather dashboard with AI, Wikipedia and local news."
+    },
+    {
+      "name": "moviedjangoai",
+      "text": "Movie suggestions with Django, OpenAI and TMDB."
+    },
+    {
+      "name": "speech-to-text",
+      "text": "Speech to text in the browser, built with Next.js."
+    }
+  ],
+  "showcase": {
+    "title": "Best project showcase on LinkedIn",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7290621709374676994/"
+  },
+  "projects": [
+    {
+      "id": "maplelawai",
+      "name": "MapleLawAI",
+      "text": "Legal help for Canadians. Ask a question and get answers drawn from Canadian legal documents.",
+      "tags": [
+        "Next.js",
+        "Vercel AI SDK",
+        "Clerk"
+      ],
+      "url": null
+    },
+    {
+      "id": "documentwhispers",
+      "name": "Document Whispers",
+      "text": "Upload a PDF and chat with it. Read the document and ask about it side by side.",
+      "tags": [
+        "Vercel AI SDK",
+        "Serverless",
+        "Clerk"
+      ],
+      "url": null
+    },
+    {
+      "id": "edgesurf",
+      "name": "EdgeSurf",
+      "text": "A self-hosted search engine that combines 21+ engines, with no tracking.",
+      "tags": [
+        "Next.js",
+        "Docker",
+        "Python"
+      ],
+      "url": "https://github.com/KenanGain/edgesurf-searchengine"
+    },
+    {
+      "id": "supergpt",
+      "name": "Super GPT",
+      "text": "Coming soon. Many LLMs in one place, with web search, document chat and video analysis.",
+      "tags": [
+        "In progress"
+      ],
+      "url": null
+    }
+  ],
+  "featured": [
+    {
+      "id": "sara",
+      "name": "Sara AI for Canadian Tire",
+      "text": "AI-enhanced shopping experience",
+      "src": "projectimg/saraai.gif",
+      "url": null
+    },
+    {
+      "id": "weather",
+      "name": "Weather 3D AI app",
+      "text": "AI, Wikipedia and local news widgets",
+      "src": "projectimg/weatheraiapp3.gif",
+      "url": "https://github.com/KenanGain/Weather-3d-ai-app"
+    },
+    {
+      "id": "gemini",
+      "name": "Fast Gemini Nano",
+      "text": "Local AI that runs inside Chrome",
+      "src": "projectimg/gemininano.gif",
+      "url": "https://github.com/KenanGain/fast-gemini-nano"
+    },
+    {
+      "id": "content",
+      "name": "AI-powered content",
+      "text": "Content generation with several LLMs",
+      "src": "Gif/falling-down-hiro-hamada.gif",
+      "url": null
+    },
+    {
+      "id": "maplelaw",
+      "name": "MapleLaw AI",
+      "text": "Legal information for Canadians",
+      "src": "projectimg/maplelawai.png",
+      "url": null
+    },
+    {
+      "id": "streaming",
+      "name": "4K60 streaming setup",
+      "text": "High-performance streaming and replay",
+      "src": "Gif/pcbuild.gif",
+      "url": null
+    },
+    {
+      "id": "cloudnative",
+      "name": "Cloud-native web apps",
+      "text": "Next.js, React, Django, Docker, K8s",
+      "src": "Gif/k8s-kubernetes.gif",
+      "url": null
+    },
+    {
+      "id": "next",
+      "name": "Next project?",
+      "text": "Let's build something together",
+      "src": "Gif/billiondollars.gif",
+      "url": "contact:email"
+    }
+  ],
+  "memes": [
+    {
+      "id": "docker",
+      "src": "Gif/docker-pull-ubuntu.gif",
+      "alt": "Meme: docker pull ubuntu"
+    },
+    {
+      "id": "linus",
+      "src": "Gif/linus-tech.gif",
+      "alt": "Meme: Linus Tech Tips"
+    },
+    {
+      "id": "tree",
+      "src": "Gif/feature-tree.gif",
+      "alt": "Meme: the feature tree"
+    },
+    {
+      "id": "python",
+      "src": "Gif/do-not-run-python-python-computer.gif",
+      "alt": "Meme: do not run Python on the computer"
+    },
+    {
+      "id": "ironman",
+      "src": "Gif/iron-man-working.gif",
+      "alt": "Iron Man working in his lab"
+    },
+    {
+      "id": "billions",
+      "src": "Gif/billions.gif",
+      "alt": "Scene from Billions"
+    }
+  ],
+  "socials": {
+    "instagram": {
+      "url": "https://www.instagram.com/knightgamer87/",
+      "posts": 382,
+      "followers": 230
+    },
+    "discord": {
+      "url": "https://discord.gg/YdDyV6QqEN",
+      "invite": "YdDyV6QqEN"
+    },
+    "youtube": {
+      "url": "https://www.youtube.com/@KnightGamer87",
+      "channel": "UCJmBG8lD1-aj1HQr4PFT-XQ"
+    },
+    "leetcode": {
+      "url": "https://leetcode.com/u/kenangain2910/",
+      "user": "kenangain2910"
+    },
+    "steam": {
+      "url": "https://steamcommunity.com/profiles/76561198828144879/",
+      "id": "76561198828144879"
+    },
+    "devto": {
+      "url": "https://dev.to/kenangain",
+      "user": "kenangain"
+    },
+    "stackoverflow": {
+      "url": "https://stackoverflow.com/users/21519409/kenan-gain",
+      "id": "21519409"
+    },
+    "stardev": {
+      "url": "https://stardev.io/developers/KenanGain"
+    },
+    "dailydev": {
+      "url": "https://app.daily.dev/kenangain",
+      "image": "https://api.daily.dev/devcards/v2/2I8I8M5jrm9jGyAV4crFo.png?type=default&r=gnk"
+    },
+    "roadmap": {
+      "url": "https://roadmap.sh",
+      "image": "https://roadmap.sh/card/tall/66832f0ad270cc49a6b89a26?variant=dark"
+    }
+  },
+  "stack": [
+    [
+      [
+        {
+          "label": "Frontend",
+          "tools": [
+            "Next.js",
+            "Tailwind",
+            "React",
+            "TypeScript",
+            "JavaScript",
+            "jQuery",
+            "HTML",
+            "CSS"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "Backend",
+          "tools": [
+            "Node.js",
+            "Django",
+            "Flask",
+            "Express"
+          ]
+        },
+        {
+          "label": "Database",
+          "tools": [
+            "MySQL",
+            "MongoDB",
+            "PostgreSQL",
+            "Neo4j"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "Containers",
+          "tools": [
+            "Docker",
+            "Kubernetes",
+            "Helm",
+            "Skaffold"
+          ]
+        },
+        {
+          "label": "Cloud providers",
+          "tools": [
+            "Azure",
+            "GCP",
+            "AWS",
+            "Oracle"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "Vector and serverless DB",
+          "tools": [
+            "Neon",
+            "Pinecone",
+            "Supabase"
+          ]
+        },
+        {
+          "label": "ELK stack",
+          "tools": [
+            "Elasticsearch",
+            "Logstash",
+            "Kibana"
+          ]
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "label": "AI and data",
+          "tools": [
+            "Python",
+            "NumPy",
+            "Pandas",
+            "TensorFlow",
+            "PyTorch"
+          ]
+        },
+        {
+          "label": "Infra as code",
+          "tools": [
+            "Terraform",
+            "Ansible"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "AI frameworks",
+          "tools": [
+            "LangChain",
+            "LangGraph",
+            "CrewAI",
+            "LlamaIndex",
+            "Ollama",
+            "HuggingFace"
+          ]
+        },
+        {
+          "label": "AI agents",
+          "tools": [
+            "OpenClaw",
+            "Hermes"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "AI models",
+          "tools": [
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Grok",
+            "DeepSeek",
+            "Qwen",
+            "Llama",
+            "Cohere"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "AI coding, editors and IDEs",
+          "tools": [
+            "Claude Code",
+            "Codex",
+            "Cursor",
+            "Kimi Code",
+            "VS Code",
+            "Visual Studio"
+          ]
+        },
+        {
+          "label": "AI creative",
+          "tools": [
+            "Muse",
+            "Higgsfield"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "Streaming",
+          "tools": [
+            "Twitch",
+            "YouTube",
+            "Kick",
+            "OBS"
+          ]
+        },
+        {
+          "label": "Video editing",
+          "tools": [
+            "Photoshop",
+            "Premiere",
+            "AfterEffects",
+            "Resolve"
+          ]
+        }
+      ]
+    ]
+  ],
+  "videos": [
+    {
+      "id": "cicZ6CvEpi0",
+      "title": "Knight Gamer Setup 2.0"
+    },
+    {
+      "id": "znd-OlyoNyQ",
+      "title": "Bora Bora (Valorant Montage)"
+    },
+    {
+      "id": "CYP_E5epgEU",
+      "title": "Lean On"
+    },
+    {
+      "id": "1HN--BxRcb4",
+      "title": "Epic Gameplay Montage"
+    },
+    {
+      "id": "sdLwa-Ckri0",
+      "title": "QHD 60FPS"
+    },
+    {
+      "id": "5avcAkIMUWw",
+      "title": "BGMI Frag Movie"
+    }
+  ],
+  "spotify": {
+    "url": "https://open.spotify.com/playlist/3ilkWwO6fhn43pkqKXn1Px?si=f04db909fd8342eb",
+    "user": "31hah4yq6es2tjearprp6ir2bmhi",
+    "datacard": "https://data-card-for-spotify.herokuapp.com/api/card?user_id=31hah4yq6es2tjearprp6ir2bmhi",
+    "text": [
+      "Copyright-free music for",
+      "coding and winding down."
+    ]
+  },
+  "support": [
+    {
+      "id": "bmc",
+      "name": "Buy Me a Coffee",
+      "icon": "buymeacoffee",
+      "url": "https://www.buymeacoffee.com/kenangain"
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "icon": "paypal",
+      "url": "https://www.paypal.com/donate/?business=V6UVH9LBFUF26&no_recurring=0&currency_code=CAD"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "icon": "stripe",
+      "url": "https://donate.stripe.com/00gg0R3Kvh0HcGkfYY"
+    },
+    {
+      "id": "kofi",
+      "name": "Ko-fi",
+      "icon": "kofi",
+      "url": "https://ko-fi.com/M4M410M65J"
+    }
+  ],
+  "nextCert": {
+    "src": "https://media.giphy.com/media/um2kBnfo55iW4ZH1Fa/giphy.gif",
+    "alt": "Coming soon: funny tech GIF"
+  },
+  "folded": [
+    "work",
+    "why",
+    "repo-activity",
+    "movies"
+  ],
+  "jokes": [
+    [
+      "Why do programmers prefer dark mode?",
+      "Because light attracts bugs."
+    ],
+    [
+      "How does a sysadmin keep a fire going?",
+      "They rotate the logs."
+    ],
+    [
+      "Why did the developer go broke?",
+      "He used up all his cache."
+    ],
+    [
+      "Why do Java developers wear glasses?",
+      "Because they can't C#."
+    ],
+    [
+      "What is a cloud engineer's favourite song?",
+      "Stairway to Heaven, deployed in three regions."
+    ],
+    [
+      "Why did the Kubernetes pod break up?",
+      "It needed more space."
+    ],
+    [
+      "How many programmers does it take to change a light bulb?",
+      "None. That's a hardware problem."
+    ],
+    [
+      "Why was the JavaScript developer sad?",
+      "He didn't know how to null his feelings."
+    ],
+    [
+      "What did the AI say to the dataset?",
+      "I think I'm overfitting you."
+    ],
+    [
+      "Why don't neural networks get lonely?",
+      "They always have hidden layers."
+    ],
+    [
+      "Why did the Docker container feel safe?",
+      "It had good isolation."
+    ],
+    [
+      "What's a programmer's favourite place?",
+      "The Foo Bar."
+    ],
+    [
+      "Why did the multi-cloud architect stay calm?",
+      "No single point of failure."
+    ],
+    [
+      "Why was the GPU tired?",
+      "Too many late-night training runs."
+    ],
+    [
+      "Why do Python programmers have low self-esteem?",
+      "They're constantly comparing themselves to others."
+    ],
+    [
+      "Why did the developer quit his job?",
+      "He didn't get arrays."
+    ],
+    [
+      "What did the Git commit say to the branch?",
+      "Let's merge and never look back."
+    ],
+    [
+      "Why was the database administrator calm in the storm?",
+      "Everything was in tables."
+    ],
+    [
+      "Why did the LLM go to school?",
+      "To improve its context."
+    ],
+    [
+      "Why did the function stop calling?",
+      "It had too many arguments."
+    ],
+    [
+      "What's an SRE's favourite exercise?",
+      "Uptime."
+    ],
+    [
+      "Why did the server go to the doctor?",
+      "It had a bad case of 503."
+    ],
+    [
+      "Why did the edge function feel important?",
+      "It was always closest to the users."
+    ],
+    [
+      "Why don't APIs ever get lost?",
+      "They always follow the right path."
+    ],
+    [
+      "How do you comfort a JavaScript bug?",
+      "You console it."
+    ],
+    [
+      "Why was the Terraform engineer so relaxed?",
+      "Everything was planned."
+    ],
+    [
+      "What did the ML model say after training?",
+      "I've learned my weights."
+    ],
+    [
+      "Why did the regex break up with the string?",
+      "It found no match."
+    ],
+    [
+      "Why did the cloud bill scare the intern?",
+      "Nobody turned off the GPUs."
+    ],
+    [
+      "What's the object-oriented way to become wealthy?",
+      "Inheritance."
+    ]
+  ],
+  "work": {
+    "note": "open to remote, hybrid and on-site roles",
+    "live": {
+      "city": "Toronto",
+      "country": "Canada",
+      "at": [
+        -79.38,
+        43.65
+      ],
+      "cities": [
+        {
+          "name": "Vancouver",
+          "at": [
+            -123.1,
+            49.3
+          ],
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Calgary",
+          "at": [
+            -114.1,
+            51
+          ],
+          "side": "r",
+          "dy": -8
+        },
+        {
+          "name": "Montreal",
+          "at": [
+            -73.6,
+            45.5
+          ],
+          "side": "r",
+          "dy": -14
+        }
+      ]
+    },
+    "from": {
+      "city": "Mumbai",
+      "country": "India",
+      "at": [
+        72.88,
+        19.08
+      ],
+      "cities": [
+        {
+          "name": "Delhi",
+          "at": [
+            77.2,
+            28.6
+          ],
+          "side": "r",
+          "dy": -4
+        },
+        {
+          "name": "Ahmedabad",
+          "at": [
+            72.6,
+            23
+          ],
+          "side": "l",
+          "dy": -4
+        },
+        {
+          "name": "Bengaluru",
+          "at": [
+            77.6,
+            13
+          ],
+          "side": "r",
+          "dy": 4
+        }
+      ]
+    },
+    "willing": [
+      {
+        "code": "US",
+        "name": "USA",
+        "cities": [
+          {
+            "name": "San Francisco",
+            "at": [
+              -122.4,
+              37.8
+            ],
+            "side": "l",
+            "dy": -2
+          },
+          {
+            "name": "Los Angeles",
+            "at": [
+              -118.2,
+              34.1
+            ],
+            "side": "l",
+            "dy": 2
+          },
+          {
+            "name": "Chicago",
+            "at": [
+              -87.6,
+              41.9
+            ],
+            "side": "l",
+            "dy": -8
+          },
+          {
+            "name": "New York",
+            "at": [
+              -74,
+              40.7
+            ],
+            "side": "r",
+            "dy": 8
+          }
+        ]
+      },
+      {
+        "code": "GB",
+        "name": "UK",
+        "cities": [
+          {
+            "name": "Manchester",
+            "at": [
+              -2.2,
+              53.5
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "London",
+            "at": [
+              -0.1,
+              51.5
+            ],
+            "side": "l",
+            "dy": 6
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "name": "Germany",
+        "cities": [
+          {
+            "name": "Berlin",
+            "at": [
+              13.4,
+              52.5
+            ],
+            "side": "r",
+            "dy": -6
+          },
+          {
+            "name": "Munich",
+            "at": [
+              11.6,
+              48.1
+            ],
+            "side": "r",
+            "dy": 6
+          }
+        ]
+      },
+      {
+        "code": "SG",
+        "name": "Singapore",
+        "cities": [
+          {
+            "name": "Singapore",
+            "at": [
+              103.8,
+              1.35
+            ],
+            "side": "r",
+            "dy": 4
+          }
+        ]
+      },
+      {
+        "code": "NZ",
+        "name": "New Zealand",
+        "cities": [
+          {
+            "name": "Auckland",
+            "at": [
+              174.8,
+              -36.8
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "Wellington",
+            "at": [
+              174.8,
+              -41.3
+            ],
+            "side": "l",
+            "dy": 8
+          }
+        ]
+      },
+      {
+        "code": "AU",
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney",
+            "at": [
+              151.2,
+              -33.9
+            ],
+            "side": "l",
+            "dy": -6
+          },
+          {
+            "name": "Melbourne",
+            "at": [
+              145,
+              -37.8
+            ],
+            "side": "l",
+            "dy": 8
+          },
+          {
+            "name": "Perth",
+            "at": [
+              115.9,
+              -32
+            ],
+            "side": "l",
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "schools": [
+      {
+        "program": "Cloud Computing",
+        "school": "Humber College",
+        "place": "Toronto, Canada",
+        "year": "2024",
+        "flag": "CA"
+      },
+      {
+        "program": "Web Development",
+        "school": "Humber College",
+        "place": "Toronto, Canada",
+        "year": "2023",
+        "flag": "CA"
+      },
+      {
+        "program": "Computer Engineering",
+        "school": "L.D. College of Engineering",
+        "place": "Ahmedabad, India",
+        "year": "2021",
+        "flag": "IN"
+      }
+    ],
+    "languages": [
+      {
+        "name": "English",
+        "level": "fluent"
+      },
+      {
+        "name": "Hindi",
+        "level": "fluent"
+      },
+      {
+        "name": "Gujarati",
+        "level": "fluent"
+      },
+      {
+        "name": "French",
+        "level": "learning"
+      }
+    ]
+  },
+  "movies": [
+    {
+      "id": "ai-dilemma",
+      "type": "Documentary talk",
+      "name": "The A.I. Dilemma",
+      "year": 2023,
+      "trailer": "xoVJKj8lcNQ",
+      "length": "1:07:31",
+      "watch": "Watch the talk",
+      "tagline": "The race to deploy AI, and what it costs.",
+      "text": "Tristan Harris and Aza Raskin, who warned us about social media, explain how a race to ship ever more powerful AI models can outpace the safety work around them. A must-watch for anyone building with LLMs: it shows why guardrails, evaluation and responsible rollout belong in the design from day one.",
+      "lesson": "Capability without safety is a liability."
+    },
+    {
+      "id": "social-dilemma",
+      "type": "Documentary",
+      "name": "The Social Dilemma",
+      "year": 2020,
+      "trailer": "uaaC57tcci0",
+      "length": "2:35",
+      "tagline": "When engagement becomes the product.",
+      "text": "Former engineers and designers from the biggest tech companies explain how recommendation algorithms are tuned to capture attention, and what that does to people and society. For developers, it is a sharp reminder that every metric we optimise for shapes how users behave.",
+      "lesson": "Design for people, not just for engagement."
+    },
+    {
+      "id": "social-network",
+      "type": "Movie",
+      "name": "The Social Network",
+      "year": 2010,
+      "trailer": "lB95KLmpLR4",
+      "length": "2:31",
+      "gif": "https://i.giphy.com/media/dxyZTfRE610Vg9pkJe/giphy.gif",
+      "tagline": "How one idea changed the world.",
+      "text": "How Facebook started in a Harvard dorm room and grew into a tech giant. It shows the raw side of entrepreneurship: how ideas are born, the fierce challenges of scaling, and the complexity of partnerships along the way.",
+      "lesson": "Ideas are just the beginning, execution is everything."
+    },
+    {
+      "id": "steve-jobs",
+      "type": "Movie",
+      "name": "Steve Jobs",
+      "year": 2015,
+      "trailer": "aEr6K1bwIVs",
+      "length": "2:41",
+      "tagline": "Visionary, relentless, and flawed.",
+      "text": "Three product launches, backstage, minutes before the curtain rises. A portrait of Steve Jobs' vision and his flaws, with lessons for founders on product design, leadership, pushing boundaries and dealing with failure.",
+      "lesson": "Visionaries aren't born; they're made through persistence."
+    },
+    {
+      "id": "jobs",
+      "type": "Movie",
+      "name": "Jobs",
+      "year": 2013,
+      "trailer": "FrvkCS0ZGPU",
+      "length": "2:20",
+      "tagline": "From a garage to the most valuable company in the world.",
+      "text": "Steve Jobs' journey from college dropout to co-founding Apple in a garage, being pushed out, and coming back. Countless lessons for founders, from product design to leadership and dealing with failure.",
+      "lesson": "Stay hungry, keep building, come back stronger."
+    },
+    {
+      "id": "blackberry",
+      "type": "Movie",
+      "name": "BlackBerry",
+      "year": 2023,
+      "trailer": "cXL_HDzBQsM",
+      "length": "2:41",
+      "gif": "https://i.giphy.com/media/XMjje5QVLT6FwykYjw/giphy.gif",
+      "tagline": "Rise and fall of a tech empire.",
+      "text": "The story of BlackBerry is a prime example of how rapid technological advances can outpace even the giants. It offers key lessons about adaptability and staying relevant in an ever-changing tech landscape.",
+      "lesson": "Innovation is continuous, don't stop evolving."
+    },
+    {
+      "id": "hummingbird",
+      "type": "Movie",
+      "name": "The Hummingbird Project",
+      "year": 2018,
+      "trailer": "3-IlhKbakFA",
+      "length": "2:28",
+      "gif": "https://i.giphy.com/media/cdIFSMpeNAztB0t5Fd/giphy.gif",
+      "tagline": "In the race for the fastest data, innovation is key.",
+      "text": "The high-stakes world of high-frequency trading, and a plan to dig a straight fibre line to shave off a millisecond. For developers working on low-latency systems or founders in FinTech, it shows why cutting-edge solutions keep you ahead.",
+      "lesson": "Speed isn't everything, but it's close."
+    },
+    {
+      "id": "big-short",
+      "type": "Movie",
+      "name": "The Big Short",
+      "year": 2015,
+      "trailer": "vgqG3ITMv1Q",
+      "length": "2:34",
+      "gif": "https://i.giphy.com/media/UDGKJdRBbLmGA/giphy.gif",
+      "tagline": "Seeing the future before it happens.",
+      "text": "A handful of outsiders spot the 2008 financial crisis before anyone else. A crucial reminder to founders and developers to anticipate market trends, understand risk and think about the long-term effects of every decision.",
+      "lesson": "Disrupt before you're disrupted."
+    },
+    {
+      "id": "dumb-money",
+      "type": "Movie",
+      "name": "Dumb Money",
+      "year": 2023,
+      "trailer": "bmr8YmwnZ3w",
+      "length": "3:05",
+      "gif": "https://i.giphy.com/media/8TB80Ei0JkkX4U22uk/giphy.gif",
+      "tagline": "When the little guy takes on the system.",
+      "text": "Retail investors take on Wall Street, much like startups challenging established companies. With the right product and a strong community, even the smallest player can make waves in the market.",
+      "lesson": "Innovation democratises success."
+    },
+    {
+      "id": "tetris",
+      "type": "Movie",
+      "name": "Tetris",
+      "year": 2023,
+      "trailer": "-BLM1naCfME",
+      "length": "2:56",
+      "tagline": "The classic puzzle of perseverance.",
+      "text": "The race to license a simple game from behind the Iron Curtain. A reminder that simplicity can lead to global success: developers and founders often chase complex solutions, but the simplest ideas can change the world.",
+      "lesson": "Keep it simple, and you'll go far."
+    },
+    {
+      "id": "imitation-game",
+      "type": "Movie",
+      "name": "The Imitation Game",
+      "year": 2014,
+      "trailer": "nuPZUUED5uk",
+      "length": "2:32",
+      "tagline": "The birth of modern computing.",
+      "text": "Alan Turing's work breaking the Enigma code laid the foundations of modern computing. A powerful story of how persistence, problem-solving and new ideas lead to breakthroughs.",
+      "lesson": "Greatness often comes from solving the hardest problems."
+    },
+    {
+      "id": "moneyball",
+      "type": "Movie",
+      "name": "Moneyball",
+      "year": 2011,
+      "trailer": "D1R-LwHbld4",
+      "length": "2:34",
+      "gif": "https://i.giphy.com/media/3o85xGJ5aYWzjNodBC/giphy.gif",
+      "tagline": "Innovation in a traditional world.",
+      "text": "Using data to disrupt a traditional industry. With analytics, the underdog Oakland A's competed against far bigger and richer teams. A fantastic story for founders and developers.",
+      "lesson": "Data-driven decisions can beat intuition."
+    },
+    {
+      "id": "founder",
+      "type": "Movie",
+      "name": "The Founder",
+      "year": 2016,
+      "trailer": "AX2uz2XYkbo",
+      "length": "2:34",
+      "tagline": "Scaling an empire.",
+      "text": "The story of McDonald's rapid expansion offers lessons on scaling a startup: the importance of systems, partnerships and finding the right business model.",
+      "lesson": "Scaling requires structure and vision."
+    },
+    {
+      "id": "pursuit",
+      "type": "Movie",
+      "name": "The Pursuit of Happyness",
+      "year": 2006,
+      "trailer": "DMOBlEcRuw8",
+      "length": "2:22",
+      "gif": "https://i.giphy.com/media/jIXcTEmU5RCpO/giphy.gif",
+      "tagline": "Overcoming the impossible.",
+      "text": "Will Smith as Chris Gardner shows that with perseverance, dedication and grit anyone can reach their dreams, however hard the journey. An inspiration for every entrepreneur who feels overwhelmed by the odds.",
+      "lesson": "Never give up, no matter how hard it gets."
+    }
+  ]
+}

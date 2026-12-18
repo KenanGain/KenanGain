@@ -1,0 +1,3 @@
+AI logos from LobeHub Icons (@lobehub/icons-static-svg 1.107.0, MIT licence, see LICENSE): https://github.com/lobehub/lobe-icons
+vscode.svg and visualstudio.svg are drawn for this profile in the shape of the Microsoft logos.
+The logos themselves are trademarks of their owners and are shown only to name the tools used.

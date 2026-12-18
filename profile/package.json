@@ -1,0 +1,26 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "media": "node media.mjs",
+    "render": "node render.mjs",
+    "check": "node check.mjs",
+    "preview": "node ../preview/server.mjs",
+    "palettes": "node palettes.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "qrcode": "1.5.4",
+    "sharp": "0.35.6",
+    "simple-icons": "14.15.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0"
+  }
+}

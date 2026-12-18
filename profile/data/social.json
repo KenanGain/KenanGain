@@ -1,0 +1,59 @@
+{
+  "devto": {
+    "posts": 7,
+    "latest": "One-Stop Developer Guide to Prompt Engineering Across OpenAI, Anthropic, and Google",
+    "reactions": 32
+  },
+  "discord": {
+    "members": 106,
+    "online": 12
+  },
+  "leetcode": {
+    "all": 44,
+    "easy": 27,
+    "medium": 16,
+    "hard": 1
+  },
+  "spotify": {
+    "artists": [
+      {
+        "name": "NEFFEX",
+        "hours": 3,
+        "image": "assets/artists/neffex.jpg"
+      },
+      {
+        "name": "RADWIMPS",
+        "hours": 1,
+        "image": "assets/artists/radwimps.jpg"
+      },
+      {
+        "name": "StreamBeats by Harris Heller",
+        "hours": 1,
+        "image": "assets/artists/streambeats-by-harris-heller.jpg"
+      },
+      {
+        "name": "John Powell",
+        "hours": 1,
+        "image": "assets/artists/john-powell.jpg"
+      },
+      {
+        "name": "Gavin Greenaway",
+        "hours": 1,
+        "image": "assets/artists/gavin-greenaway.jpg"
+      }
+    ]
+  },
+  "stackoverflow": {
+    "reputation": 36,
+    "badges": 4
+  },
+  "steam": {
+    "level": 8,
+    "since": "2018"
+  },
+  "youtube": {
+    "subscribers": "1.39K",
+    "views": "333.47K",
+    "videos": "1.29K"
+  }
+}
