@@ -192,7 +192,7 @@
 
 <p align="center">
 <a href="https://www.instagram.com/knightgamer87/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><img src="profile/cards/social-instagram-light.svg" width="32.2%" alt="Instagram: 382 posts, 230 followers. @knightgamer87"></picture></a>
-<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 12 online. Knight Gamer community"></picture></a>
+<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 15 online. Knight Gamer community"></picture></a>
 <a href="https://www.youtube.com/@KnightGamer87"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-youtube-dark.svg"><img src="profile/cards/social-youtube-light.svg" width="32.2%" alt="YouTube: 1.39K subscribers, 333.48K views, 1.29K videos. @KnightGamer87"></picture></a>
 <a href="https://leetcode.com/u/kenangain2910/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-leetcode-dark.svg"><img src="profile/cards/social-leetcode-light.svg" width="32.2%" alt="LeetCode: 27 easy, 16 medium, 1 hard. 44 solved"></picture></a>
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
