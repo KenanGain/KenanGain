@@ -89,7 +89,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 1,088 contributions since Jan 25, 2023. Current streak 1 days. Longest streak 8 days, Jun 27, 2024 to Jul 4, 2024."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 1,088 contributions since Jan 25, 2023. Current streak 0 days. Longest streak 8 days, Jun 27, 2024 to Jul 4, 2024."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rank-dark.svg"><img src="profile/cards/rank-light.svg" width="49.2%" alt="GitHub rank B-. Total stars earned: 91. Commits (last year): 183. Pull requests: 4. Issues: 1. Contributed to (last year): 7. Rank B-, top 64%."></picture>
 </p>
 
@@ -116,7 +116,7 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-contributions-dark.svg"><img src="profile/cards/h-contributions-light.svg" width="100%" alt="Contributions"></picture></h3>
 
 <p align="center">
-<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the last year. 189 contributions in the last year. Current streak 1 days. Longest streak this year 6 days, Feb 22, 2026 to Feb 27, 2026."></picture></a>
+<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the last year. 189 contributions in the last year. Current streak 0 days. Longest streak this year 6 days, Feb 22, 2026 to Feb 27, 2026."></picture></a>
 </p>
 
 <p align="center">
@@ -192,7 +192,7 @@
 
 <p align="center">
 <a href="https://www.instagram.com/knightgamer87/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><img src="profile/cards/social-instagram-light.svg" width="32.2%" alt="Instagram: 382 posts, 230 followers. @knightgamer87"></picture></a>
-<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 10 online. Knight Gamer community"></picture></a>
+<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 11 online. Knight Gamer community"></picture></a>
 <a href="https://www.youtube.com/@KnightGamer87"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-youtube-dark.svg"><img src="profile/cards/social-youtube-light.svg" width="32.2%" alt="YouTube: 1.39K subscribers, 333.48K views, 1.29K videos. @KnightGamer87"></picture></a>
 <a href="https://leetcode.com/u/kenangain2910/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-leetcode-dark.svg"><img src="profile/cards/social-leetcode-light.svg" width="32.2%" alt="LeetCode: 27 easy, 16 medium, 1 hard. 44 solved"></picture></a>
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the developer quit his job? A: He didn't get arrays."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: What did the Git commit say to the branch? A: Let's merge and never look back."></picture>
 </p>
 
 <p align="center">
