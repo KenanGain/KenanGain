@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why was the database administrator calm in the storm? A: Everything was in tables."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the LLM go to school? A: To improve its context."></picture>
 </p>
 
 <p align="center">
