@@ -120,7 +120,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,088 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 189. Longest streak 8 days. 46 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,088 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 189. Longest streak 8 days. 47 followers."></picture>
 <a href="https://github.com/KenanGain/KenanGain/commits/main"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/readme-activity-dark.svg"><img src="profile/cards/readme-activity-light.svg" width="49.2%" alt="README activity. 524 commits to KenanGain/KenanGain since 2023-01. Busiest month 2024-07 with 183 commits."></picture></a>
 </p>
 
@@ -140,7 +140,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 995, level 5 of 6. Contributions 1,088, level 6 of 6. Stars 91, level 3 of 6. Repos 82, level 3 of 6. Followers 46, level 2 of 6. Streak 8, level 3 of 6. Pull requests 4, level 1 of 6. Issues 1, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 995, level 5 of 6. Contributions 1,088, level 6 of 6. Stars 91, level 3 of 6. Repos 82, level 3 of 6. Followers 47, level 2 of 6. Streak 8, level 3 of 6. Pull requests 4, level 1 of 6. Issues 1, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-videos-dark.svg"><img src="profile/cards/h-videos-light.svg" width="100%" alt="Videos"></picture></h3>
@@ -192,13 +192,13 @@
 
 <p align="center">
 <a href="https://www.instagram.com/knightgamer87/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><img src="profile/cards/social-instagram-light.svg" width="32.2%" alt="Instagram: 382 posts, 230 followers. @knightgamer87"></picture></a>
-<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 11 online. Knight Gamer community"></picture></a>
+<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 12 online. Knight Gamer community"></picture></a>
 <a href="https://www.youtube.com/@KnightGamer87"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-youtube-dark.svg"><img src="profile/cards/social-youtube-light.svg" width="32.2%" alt="YouTube: 1.39K subscribers, 333.48K views, 1.29K videos. @KnightGamer87"></picture></a>
 <a href="https://leetcode.com/u/kenangain2910/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-leetcode-dark.svg"><img src="profile/cards/social-leetcode-light.svg" width="32.2%" alt="LeetCode: 27 easy, 16 medium, 1 hard. 44 solved"></picture></a>
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
 <a href="https://dev.to/kenangain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-devto-dark.svg"><img src="profile/cards/social-devto-light.svg" width="32.2%" alt="DEV: 7 posts, 32 reactions. Latest: One-Stop Developer Guide to Prompt Engineering Across OpenAI, Anthropic, and Google"></picture></a>
 <a href="https://stackoverflow.com/users/21519409/kenan-gain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-stackoverflow-dark.svg"><img src="profile/cards/social-stackoverflow-light.svg" width="32.2%" alt="Stack Overflow: 36 reputation, 4 badges. Kenan Gain"></picture></a>
-<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-github-dark.svg"><img src="profile/cards/social-github-light.svg" width="32.2%" alt="GitHub: 46 followers, 82 repos, 91 stars. @KenanGain"></picture></a>
+<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-github-dark.svg"><img src="profile/cards/social-github-light.svg" width="32.2%" alt="GitHub: 47 followers, 82 repos, 91 stars. @KenanGain"></picture></a>
 <a href="https://stardev.io/developers/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-stardev-dark.svg"><img src="profile/cards/social-stardev-light.svg" width="32.2%" alt="Stardev. Developer rankings by language"></picture></a>
 </p>
 
