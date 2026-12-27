@@ -742,8 +742,13 @@
     "src": "https://media.giphy.com/media/um2kBnfo55iW4ZH1Fa/giphy.gif",
     "alt": "Coming soon: funny tech GIF"
   },
+  "opinion": {
+    "label": "Unpopular opinion:",
+    "text": "The results you get using AI are largely dependent on your IQ level."
+  },
   "folded": [
     "work",
+    "opinion",
     "why",
     "repo-activity",
     "movies"
