@@ -95,7 +95,6 @@ add('header', t => intro.header(t, ctx));
 add('about', t => intro.about(t, ctx));
 add('open-to-work', t => work.openToWork(t, ctx));
 add('education', t => work.education(t, ctx));
-add('opinion', t => more.opinion(t, ctx));
 config.connect.forEach((item, i) => add(`connect-${item.icon}`, t => intro.connect(t, item, i)));
 for (const group of ['cloud', 'ai']) for (const [i, item] of config.certs[group].entries()) {
   const badge = await dataUri(path.join(REPO, 'badges', item.badge), 256, 256, 'png', true);
@@ -152,14 +151,14 @@ contact.forEach((item, i) => add(`contact-${item.id}`, t => more.qr(t, item, i, 
 add('footer', t => intro.footer(t, ctx));
 
 const HEADINGS = {
-  connect: 'Connect with me', work: 'Open to work', education: 'Education and languages', opinion: 'Unpopular opinion', 'cloud-certs': 'Cloud certifications', 'ai-certs': 'AI certifications', why: 'Why multi-cloud and AI',
+  connect: 'Connect with me', work: 'Open to work', education: 'Education and languages', 'cloud-certs': 'Cloud certifications', 'ai-certs': 'AI certifications', why: 'Why multi-cloud and AI',
   stats: 'GitHub stats', repos: 'Top repositories', contributions: 'Contributions', 'repo-activity': 'README activity', stars: 'Stars and trophies', videos: 'Videos', movies: 'Movies and documentaries',
   projects: 'Projects', featured: 'Featured projects', social: 'Social stats', stack: 'Tech stack', youtube: 'My YouTube channel',
   memes: 'GIFs, memes & jokes', spotify: 'Spotify', support: 'Support me', contact: "Let's connect",
 };
 for (const [id, title] of Object.entries(HEADINGS)) add(`h-${id}`, t => intro.heading(t, title.replace('and', '&')));
 const FOLD_NOTES = {
-  connect: `${config.connect.length} links`, work: `${config.work.live.city} · open to ${config.work.willing.length} countries`, opinion: 'about AI', 'cloud-certs': `${config.certs.cloud.length} certifications`, 'ai-certs': `${config.certs.ai.length} certifications`,
+  connect: `${config.connect.length} links`, work: `${config.work.live.city} · open to ${config.work.willing.length} countries`, 'cloud-certs': `${config.certs.cloud.length} certifications`, 'ai-certs': `${config.certs.ai.length} certifications`,
   why: 'reasons and roadmap', stats: 'stats and languages', repos: `${config.repos.length} repositories`, contributions: 'last 12 months', 'repo-activity': 'issues, PRs, commits',
   stars: 'star history and trophies', videos: 'project showcase', movies: `${config.movies.length} picks`, projects: `${config.projects.length} projects`, featured: `${config.featured.length} projects`,
   social: `${SOCIAL.length} profiles`, stack: `${config.stack.flat(2).reduce((n, g) => n + g.tools.length, 0)} tools`, youtube: `${config.videos.length} videos`,
@@ -199,7 +198,6 @@ const SECTIONS = [
     row(pic('about', D.full))]],
   ['work', [row(pic('open-to-work', D.full))]],
   ['education', [row(pic('education', D.full))]],
-  ['opinion', [row(pic('opinion', D.full))]],
   ['cloud-certs', [row(config.certs.cloud.map(c => pic(`cert-${c.id}`, D.fifth, c.url)), media('cert-next.webp', D.fifth, config.nextCert.alt))]],
   ['ai-certs', [row(config.certs.ai.map(c => pic(`cert-${c.id}`, D.fifth, c.url)), media('cert-next.webp', D.fifth, config.nextCert.alt))]],
   ['why', [row(pic('why', D.half), pic('roadmap', D.half))]],

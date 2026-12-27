@@ -151,19 +151,6 @@ export function joke(theme, { config, gh }) {
   return c;
 }
 
-// Unpopular opinion: a terminal prompt, then the opinion in big type with a blinking cursor.
-export function opinion(theme, { config }) {
-  const { label, text } = config.opinion, W = SIZE.full - 120;
-  const lines = new Card(theme, SIZE.full, 100).wrap(text, W, 34);
-  const c = new Card(theme, SIZE.full, 150 + lines.length * 48, { title: `${label} ${text}` });
-  const T = c.T;
-  c.add(c.text(32, 50, '~/kenan $ cat unpopular-opinion.txt', { size: 18, fill: T.sub }));
-  c.add(c.sq(32, 76, 18, T.lv[4], { cls: c.anim('pop', 0.2) }), c.text(64, 92, label, { size: 22, weight: 700, fill: T.sub }));
-  lines.forEach((l, i) => c.add(`<g class="${c.anim('rise', 0.4 + i * 0.25)}">${c.text(64, 146 + i * 48, l, { size: 34, weight: 700 })}</g>`));
-  c.add(`<rect class="${c.anim('blink', 0, { duration: 1, timing: 'steps(1)' })}" x="${SIZE.full - 60}" y="34" width="12" height="20" fill="${T.text}"/>`);
-  return c;
-}
-
 // A tiny runner game drawn in squares: the dino jumps each cactus forever, and the score ticks up.
 const DINO = [
   '..........XXXXXXXX', '..........XX.XXXXX', '..........XXXXXXXX', '..........XXXXXXXX', '..........XXXXX...', '..........XXXXXXX.',

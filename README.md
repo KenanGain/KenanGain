@@ -42,15 +42,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/education-dark.svg"><img src="profile/cards/education-light.svg" width="100%" alt="Education: Cloud Computing, Humber College, Toronto, Canada (2024); Web Development, Humber College, Toronto, Canada (2023); Computer Engineering, L.D. College of Engineering, Ahmedabad, India (2021). Languages: English (fluent), Hindi (fluent), Gujarati (fluent), French (learning)."></picture>
 </p>
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-opinion-dark.svg"><img src="profile/cards/fold-opinion-light.svg" width="96%" alt="Unpopular opinion: about AI. Click to open or close."></picture></summary>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/opinion-dark.svg"><img src="profile/cards/opinion-light.svg" width="100%" alt="Unpopular opinion: The results you get using AI are largely dependent on your IQ level."></picture>
-</p>
-
-</details>
-
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-cloud-certs-dark.svg"><img src="profile/cards/h-cloud-certs-light.svg" width="100%" alt="Cloud certifications"></picture></h3>
 
 <p align="center">
