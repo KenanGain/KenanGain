@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why don't APIs ever get lost? A: They always follow the right path."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: How do you comfort a JavaScript bug? A: You console it."></picture>
 </p>
 
 <p align="center">
