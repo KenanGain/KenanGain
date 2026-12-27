@@ -84,22 +84,22 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-stats-dark.svg"><img src="profile/cards/h-stats-light.svg" width="100%" alt="GitHub stats"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 998, PRs: 5, Issues: 1, Stars: 92, Repos: 82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 1,000, PRs: 6, Issues: 2, Stars: 92, Repos: 82"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49.2%" alt="Languages. Python 83%, TypeScript 13%, JavaScript 1%, C 1%, Cython 1%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 1,092 contributions since Jan 25, 2023. Current streak 1 days. Longest streak 8 days, Jun 27, 2024 to Jul 4, 2024."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rank-dark.svg"><img src="profile/cards/rank-light.svg" width="49.2%" alt="GitHub rank B-. Total stars earned: 92. Commits (last year): 186. Pull requests: 5. Issues: 1. Contributed to (last year): 7. Rank B-, top 63%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 1,097 contributions since Jan 25, 2023. Current streak 1 days. Longest streak 8 days, Jun 27, 2024 to Jul 4, 2024."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rank-dark.svg"><img src="profile/cards/rank-light.svg" width="49.2%" alt="GitHub rank B. Total stars earned: 92. Commits (last year): 188. Pull requests: 6. Issues: 2. Contributed to (last year): 7. Rank B, top 63%."></picture>
 </p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-repo-dark.svg"><img src="profile/cards/langs-repo-light.svg" width="49.2%" alt="Top languages by repo. JavaScript 18 repos, Python 16 repos, TypeScript 15 repos, HTML 5 repos, HCL 3 repos, Jupyter Notebook 2 repos."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-commit-dark.svg"><img src="profile/cards/langs-commit-light.svg" width="49.2%" alt="Top languages by commit. JavaScript 628 commits, TypeScript 224 commits, Python 41 commits, Dart 12 commits, HTML 7 commits, HCL 3 commits."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/langs-commit-dark.svg"><img src="profile/cards/langs-commit-light.svg" width="49.2%" alt="Top languages by commit. JavaScript 630 commits, TypeScript 224 commits, Python 41 commits, Dart 12 commits, HTML 7 commits, HCL 3 commits."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Activity. 193 contributions in the last year, 82 public repos, on GitHub for 3 years. Busiest week: 26 contributions."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Activity. 198 contributions in the last year, 82 public repos, on GitHub for 3 years. Busiest week: 26 contributions."></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-repos-dark.svg"><img src="profile/cards/h-repos-light.svg" width="100%" alt="Top repositories"></picture></h3>
@@ -116,19 +116,19 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-contributions-dark.svg"><img src="profile/cards/h-contributions-light.svg" width="100%" alt="Contributions"></picture></h3>
 
 <p align="center">
-<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the last year. 193 contributions in the last year. Current streak 1 days. Longest streak this year 6 days, Feb 22, 2026 to Feb 27, 2026."></picture></a>
+<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the last year. 198 contributions in the last year. Current streak 1 days. Longest streak this year 6 days, Feb 22, 2026 to Feb 27, 2026."></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,092 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 193. Longest streak 8 days. 46 followers."></picture>
-<a href="https://github.com/KenanGain/KenanGain/commits/main"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/readme-activity-dark.svg"><img src="profile/cards/readme-activity-light.svg" width="49.2%" alt="README activity. 527 commits to KenanGain/KenanGain since 2023-01. Busiest month 2024-07 with 183 commits."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,097 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 198. Longest streak 8 days. 46 followers."></picture>
+<a href="https://github.com/KenanGain/KenanGain/commits/main"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/readme-activity-dark.svg"><img src="profile/cards/readme-activity-light.svg" width="49.2%" alt="README activity. 529 commits to KenanGain/KenanGain since 2023-01. Busiest month 2024-07 with 183 commits."></picture></a>
 </p>
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fold-repo-activity-dark.svg"><img src="profile/cards/fold-repo-activity-light.svg" width="96%" alt="README activity: issues, PRs, commits. Click to open or close."></picture></summary>
 
 <p align="center">
-<a href="https://github.com/KenanGain/KenanGain/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-activity-dark.svg"><img src="profile/cards/repo-activity-light.svg" width="100%" alt="KenanGain/KenanGain activity. 8 contributions in the last 30 days: 7 commits, 1 pull requests, 0 issues. Top contributors: KenanGain 527 commits."></picture></a>
+<a href="https://github.com/KenanGain/KenanGain/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-activity-dark.svg"><img src="profile/cards/repo-activity-light.svg" width="100%" alt="KenanGain/KenanGain activity. 10 contributions in the last 30 days: 9 commits, 1 pull requests, 0 issues. Top contributors: KenanGain 529 commits."></picture></a>
 </p>
 
 </details>
@@ -140,7 +140,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 998, level 5 of 6. Contributions 1,092, level 6 of 6. Stars 92, level 3 of 6. Repos 82, level 3 of 6. Followers 46, level 2 of 6. Streak 8, level 3 of 6. Pull requests 5, level 1 of 6. Issues 1, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 1,000, level 6 of 6. Contributions 1,097, level 6 of 6. Stars 92, level 3 of 6. Repos 82, level 3 of 6. Followers 46, level 2 of 6. Streak 8, level 3 of 6. Pull requests 6, level 1 of 6. Issues 2, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-videos-dark.svg"><img src="profile/cards/h-videos-light.svg" width="100%" alt="Videos"></picture></h3>
@@ -192,7 +192,7 @@
 
 <p align="center">
 <a href="https://www.instagram.com/knightgamer87/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><img src="profile/cards/social-instagram-light.svg" width="32.2%" alt="Instagram: 382 posts, 230 followers. @knightgamer87"></picture></a>
-<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 12 online. Knight Gamer community"></picture></a>
+<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 14 online. Knight Gamer community"></picture></a>
 <a href="https://www.youtube.com/@KnightGamer87"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-youtube-dark.svg"><img src="profile/cards/social-youtube-light.svg" width="32.2%" alt="YouTube: 1.39K subscribers, 333.49K views, 1.29K videos. @KnightGamer87"></picture></a>
 <a href="https://leetcode.com/u/kenangain2910/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-leetcode-dark.svg"><img src="profile/cards/social-leetcode-light.svg" width="32.2%" alt="LeetCode: 27 easy, 16 medium, 1 hard. 44 solved"></picture></a>
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
