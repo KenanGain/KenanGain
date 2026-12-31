@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the regex break up with the string? A: It found no match."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the cloud bill scare the intern? A: Nobody turned off the GPUs."></picture>
 </p>
 
 <p align="center">
