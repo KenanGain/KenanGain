@@ -120,7 +120,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,097 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 198. Longest streak 8 days. 47 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/summary-dark.svg"><img src="profile/cards/summary-light.svg" width="49.2%" alt="All-time summary. 1,097 contributions since 2023: 2023 122, 2024 560, 2025 217, 2026 198, 2027 0. Longest streak 8 days. 47 followers."></picture>
 <a href="https://github.com/KenanGain/KenanGain/commits/main"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/readme-activity-dark.svg"><img src="profile/cards/readme-activity-light.svg" width="49.2%" alt="README activity. 529 commits to KenanGain/KenanGain since 2023-01. Busiest month 2024-07 with 183 commits."></picture></a>
 </p>
 
@@ -192,7 +192,7 @@
 
 <p align="center">
 <a href="https://www.instagram.com/knightgamer87/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-instagram-dark.svg"><img src="profile/cards/social-instagram-light.svg" width="32.2%" alt="Instagram: 382 posts, 230 followers. @knightgamer87"></picture></a>
-<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 13 online. Knight Gamer community"></picture></a>
+<a href="https://discord.gg/YdDyV6QqEN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-discord-dark.svg"><img src="profile/cards/social-discord-light.svg" width="32.2%" alt="Discord: 106 members, 12 online. Knight Gamer community"></picture></a>
 <a href="https://www.youtube.com/@KnightGamer87"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-youtube-dark.svg"><img src="profile/cards/social-youtube-light.svg" width="32.2%" alt="YouTube: 1.39K subscribers, 333.49K views, 1.29K videos. @KnightGamer87"></picture></a>
 <a href="https://leetcode.com/u/kenangain2910/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-leetcode-dark.svg"><img src="profile/cards/social-leetcode-light.svg" width="32.2%" alt="LeetCode: 27 easy, 16 medium, 1 hard. 44 solved"></picture></a>
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why did the cloud bill scare the intern? A: Nobody turned off the GPUs."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: What's the object-oriented way to become wealthy? A: Inheritance."></picture>
 </p>
 
 <p align="center">
