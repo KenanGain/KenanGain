@@ -84,13 +84,13 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-stats-dark.svg"><img src="profile/cards/h-stats-light.svg" width="100%" alt="GitHub stats"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 1,005, PRs: 6, Issues: 2, Stars: 92, Repos: 85"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49.2%" alt="GitHub stats. Commits: 1,005, PRs: 6, Issues: 2, Stars: 93, Repos: 85"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49.2%" alt="Languages. Python 82%, TypeScript 14%, JavaScript 1%, C 1%, Cython 1%, Other 1%"></picture>
 </p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-ring-dark.svg"><img src="profile/cards/streak-ring-light.svg" width="49.2%" alt="Streak. 1,105 contributions since Jan 25, 2023. Current streak 2 days. Longest streak 8 days, Jun 27, 2024 to Jul 4, 2024."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rank-dark.svg"><img src="profile/cards/rank-light.svg" width="49.2%" alt="GitHub rank B. Total stars earned: 92. Commits (last year): 193. Pull requests: 6. Issues: 2. Contributed to (last year): 10. Rank B, top 63%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rank-dark.svg"><img src="profile/cards/rank-light.svg" width="49.2%" alt="GitHub rank B. Total stars earned: 93. Commits (last year): 193. Pull requests: 6. Issues: 2. Contributed to (last year): 10. Rank B, top 63%."></picture>
 </p>
 
 <p align="center">
@@ -136,11 +136,11 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-stars-dark.svg"><img src="profile/cards/h-stars-light.svg" width="100%" alt="Stars &amp; trophies"></picture></h3>
 
 <p align="center">
-<a href="https://github.com/KenanGain/KenanGain/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/star-history-dark.svg"><img src="profile/cards/star-history-light.svg" width="100%" alt="Star history. KenanGain/KenanGain has 69 stars, the first on Aug 16, 2024, the latest on Dec 25, 2026."></picture></a>
+<a href="https://github.com/KenanGain/KenanGain/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/star-history-dark.svg"><img src="profile/cards/star-history-light.svg" width="100%" alt="Star history. KenanGain/KenanGain has 70 stars, the first on Aug 16, 2024, the latest on Jan 1, 2027."></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 1,005, level 6 of 6. Contributions 1,105, level 6 of 6. Stars 92, level 3 of 6. Repos 85, level 3 of 6. Followers 47, level 2 of 6. Streak 8, level 3 of 6. Pull requests 6, level 1 of 6. Issues 2, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies. Commits 1,005, level 6 of 6. Contributions 1,105, level 6 of 6. Stars 93, level 3 of 6. Repos 85, level 3 of 6. Followers 47, level 2 of 6. Streak 8, level 3 of 6. Pull requests 6, level 1 of 6. Issues 2, level 1 of 6. Levels start at 1, 10, 50, 100, 500 and 1,000 (streak: 1, 3, 7, 14, 30 and 100 days)."></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/h-videos-dark.svg"><img src="profile/cards/h-videos-light.svg" width="100%" alt="Videos"></picture></h3>
@@ -198,7 +198,7 @@
 <a href="https://steamcommunity.com/profiles/76561198828144879/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-steam-dark.svg"><img src="profile/cards/social-steam-light.svg" width="32.2%" alt="Steam: 8 level, 2018 member since. Kenan Gain"></picture></a>
 <a href="https://dev.to/kenangain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-devto-dark.svg"><img src="profile/cards/social-devto-light.svg" width="32.2%" alt="DEV: 7 posts, 32 reactions. Latest: One-Stop Developer Guide to Prompt Engineering Across OpenAI, Anthropic, and Google"></picture></a>
 <a href="https://stackoverflow.com/users/21519409/kenan-gain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-stackoverflow-dark.svg"><img src="profile/cards/social-stackoverflow-light.svg" width="32.2%" alt="Stack Overflow: 36 reputation, 4 badges. Kenan Gain"></picture></a>
-<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-github-dark.svg"><img src="profile/cards/social-github-light.svg" width="32.2%" alt="GitHub: 47 followers, 85 repos, 92 stars. @KenanGain"></picture></a>
+<a href="https://github.com/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-github-dark.svg"><img src="profile/cards/social-github-light.svg" width="32.2%" alt="GitHub: 47 followers, 85 repos, 93 stars. @KenanGain"></picture></a>
 <a href="https://stardev.io/developers/KenanGain"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/social-stardev-dark.svg"><img src="profile/cards/social-stardev-light.svg" width="32.2%" alt="Stardev. Developer rankings by language"></picture></a>
 </p>
 
@@ -262,7 +262,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: What's the object-oriented way to become wealthy? A: Inheritance."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/joke-dark.svg"><img src="profile/cards/joke-light.svg" width="100%" alt="Joke of the day. Q: Why do programmers prefer dark mode? A: Because light attracts bugs."></picture>
 </p>
 
 <p align="center">
